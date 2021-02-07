@@ -36,3 +36,10 @@ Er is een Object.assign functie die alle eigenschappen van het ene object naar h
 Arrays zijn dus gewoon een soort object dat gespecialiseerd is in het opslaan van reeksen dingen.
 
 ## Veranderlijkheid
+
+getallen, tekenreeksen en Booleans, zijn allemaal onveranderlijk - het is onmogelijk om waarden van die typen te wijzigen.
+
+Je gebruikt een **let** binding om een ​​veranderend getal bij te houden. Een **const** binding kan zelf niet worden gewijzigd, deze is constant.
+
+Wanneer je objecten vergelijkt met de JavaScript == operator, vergelijkt het op identiteit: het zal alleen **true** produceren als beide objecten precies dezelfde waarde hebben.
+
