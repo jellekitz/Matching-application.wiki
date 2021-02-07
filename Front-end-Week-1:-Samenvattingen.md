@@ -35,7 +35,7 @@ Er is een Object.assign functie die alle eigenschappen van het ene object naar h
 
 Arrays zijn dus gewoon een soort object dat gespecialiseerd is in het opslaan van reeksen dingen.
 
-## Veranderlijkheid
+## Mutability
 
 getallen, tekenreeksen en Booleans, zijn allemaal onveranderlijk - het is onmogelijk om waarden van die typen te wijzigen.
 
