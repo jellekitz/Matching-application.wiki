@@ -1,4 +1,4 @@
-**Bevindingen artikel 1**
+# Bevindingen artikel 1
 
 ## Data sets
 
@@ -43,3 +43,32 @@ Je gebruikt een **let** binding om een ​​veranderend getal bij te houden. Ee
 
 Wanneer je objecten vergelijkt met de JavaScript == operator, vergelijkt het op identiteit: het zal alleen **true** produceren als beide objecten precies dezelfde waarde hebben.
 
+# Bevindingen artikel 2
+
+## Networks and the Internet
+
+Computernetwerken bestaan ​​al sinds de jaren vijftig. In de jaren tachtig werd er een manier verzonnen om gegevens tussen computers te versturen, dit werd het internet genoemd.
+
+Een netwerkprotocol beschrijft een communicatiestijl via een netwerk. Er zijn protocollen voor het verzenden van e-mail, voor het ophalen van e-mail, voor het delen van bestanden enz. 
+
+Het Hypertext Transfer Protocol (HTTP) is een protocol voor het ophalen van benoemde bronnen (stukjes informatie, zoals webpagina's of afbeeldingen).
+
+Een TCP-verbinding (Transmission Control Protocol) werkt als volgt: de ene computer moet wachten of luisteren voordat andere computers ermee beginnen te praten. Om te kunnen luisteren naar verschillende soorten communicatie tegelijkertijd, heeft elke "luisteraar" een nummer (een poort genaamd) die eraan is gekoppeld. De luistercomputer wordt de server genoemd en de verbindende computer wordt de client genoemd.
+
+## The Web
+
+Het World Wide Web is een reeks protocollen en indelingen waarmee we webpagina's in een browser kunnen bezoeken. Elk document op het web wordt genoemd door een Uniform Resource Locator (URL).
+
+Machines die met internet zijn verbonden, krijgen een IP-adres , een nummer dat kan worden gebruikt om berichten naar die machine te sturen
+
+## HTML
+
+HTML staat voor Hypertext Markup Language en is het documentformaat dat wordt gebruikt voor webpagina's. HTML bestaat uit tekst en tags < >. Deze tags dienen bijna allemaal te worden afgesloten op een paar na als ze niks omsluiten. Een HTML bestand bestaat uit een <head>, <body> en een <footer>.
+
+## HTML and JavaScript
+
+Door middel van een <script> tag kan je JavaScript direct in een HTML bestand zetten. Het is ook mogelijk om via deze tag een extern bestand te koppelen.
+
+## In the sandbox
+
+Het isoleren van een programmeeromgeving wordt sandboxing genoemd, waarbij het idee is dat het programma onschadelijk in een sandbox speelt.
