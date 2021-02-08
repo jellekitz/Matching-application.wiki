@@ -75,5 +75,18 @@ Het isoleren van een programmeeromgeving wordt sandboxing genoemd, waarbij het i
 
 # Bevindingen artikel 3
 
-De browser bouwt een model op van de structuur van het HTML document en gebruikt dit model om de pagina op het scherm te tekenen. Deze weergave wordt het Document Object Model of afgekort DOM genoemd.
+De browser bouwt een model op van de structuur van het HTML document en gebruikt dit model om de pagina op het scherm te tekenen. Deze weergave wordt het Document Object Model of afgekort DOM genoemd. Dit word vaak vergeleken met een boom (syntaxtree). De DOM word ook wel de taal neutrale interface genoemd omdat het in meerdere talen de "standaard" is.
 
+DOM-knooppunten (nodes) bevatten veel links naar andere nabijgelegen knooppunten. elk knooppunt heeft een parentNodeeigenschap die verwijst naar het knooppunt waar het deel van uitmaakt, indien aanwezig. Je kan door middel van **getElementsByTagName** en **getElementsByClassName** de knooppunten beïnvloeden.
+
+Vrijwel alles over de DOM-datastructuur kan worden gewijzigd. De vorm van de documentboom kan worden gewijzigd door parent & child relations te wijzigen. Knooppunten hebben een removemethode om ze uit hun huidige bovenliggende knooppunt te verwijderen.
+
+Het is mogelijk om nieuwe knooppunten te maken door middel van document.createTextNode.
+
+Sommige element kenmerken, zoals href voor links, zijn toegankelijk via een eigenschap met dezelfde naam op het DOM-object van het element. Dit is het geval voor de meest gebruikte standaardattributen.
+
+Er bestaan inline en blok elementen. Voorbeelden van inline elementen zijn bijvoorbeeld <a> & <strong> en voor blok elementen zijn dit <p> & <h1>. Blok elementen blijven op dezelfde regel hangen terwijl inline elementen naar een volgende regel springen.
+
+Een style-attribuut kan één of meer declaraties bevatten, die een eigenschap (zoals color) zijn, gevolgd door een dubbele punt en een waarde (zoals groen). Als er meer dan één aangifte is, moeten ze worden gescheiden door puntkomma's, zoals in "color: red; border: none".
+
+Het stylingsysteem voor HTML wordt CSS genoemd, voor Cascading Style Sheets. Een stylesheet is een set regels voor het stylen van elementen in een document. Het kan in een <style> tag worden gegeven of in een extern bestand.
