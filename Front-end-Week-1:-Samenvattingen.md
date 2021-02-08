@@ -85,7 +85,7 @@ Het is mogelijk om nieuwe knooppunten te maken door middel van document.createTe
 
 Sommige element kenmerken, zoals href voor links, zijn toegankelijk via een eigenschap met dezelfde naam op het DOM-object van het element. Dit is het geval voor de meest gebruikte standaardattributen.
 
-Er bestaan inline en blok elementen. Voorbeelden van inline elementen zijn bijvoorbeeld <a> & <strong> en voor blok elementen zijn dit <p> & <h1>. Blok elementen blijven op dezelfde regel hangen terwijl inline elementen naar een volgende regel springen.
+Er bestaan inline en blok elementen. Voorbeelden van inline elementen zijn bijvoorbeeld a & strong en voor blok elementen zijn dit p & h1. Blok elementen blijven op dezelfde regel hangen terwijl inline elementen naar een volgende regel springen.
 
 Een style-attribuut kan één of meer declaraties bevatten, die een eigenschap (zoals color) zijn, gevolgd door een dubbele punt en een waarde (zoals groen). Als er meer dan één aangifte is, moeten ze worden gescheiden door puntkomma's, zoals in "color: red; border: none".
 
