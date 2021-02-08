@@ -72,3 +72,8 @@ Door middel van een <script> tag kan je JavaScript direct in een HTML bestand ze
 ## In the sandbox
 
 Het isoleren van een programmeeromgeving wordt sandboxing genoemd, waarbij het idee is dat het programma onschadelijk in een sandbox speelt.
+
+# Bevindingen artikel 3
+
+De browser bouwt een model op van de structuur van het HTML document en gebruikt dit model om de pagina op het scherm te tekenen. Deze weergave wordt het Document Object Model of afgekort DOM genoemd.
+
