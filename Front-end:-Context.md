@@ -23,3 +23,6 @@ In het kort: context verwijst naar het object waartoe een functie behoort.
 Hierboven zie je twee voorbeelden. De eerste geeft een alert "a" en de tweede "b". 
 sayName runt in de context van variable a/b. this.name verwijst naar variable a -> name: a.
 
+## Bronnen
+
+What is the difference between scope and context in JavaScript. (2021, 10 februari). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
