@@ -43,6 +43,8 @@ Je gebruikt een **let** binding om een ​​veranderend getal bij te houden. Ee
 
 Wanneer je objecten vergelijkt met de JavaScript == operator, vergelijkt het op identiteit: het zal alleen **true** produceren als beide objecten precies dezelfde waarde hebben.
 
+eloquentjavascript.net. (z.d.-a). Data Structures: Objects and Arrays :: Eloquent JavaScript. Geraadpleegd op 25 februari 2021, van https://eloquentjavascript.net/04_data.html
+
 # Bevindingen artikel 2
 
 ## Networks and the Internet
@@ -73,6 +75,8 @@ Door middel van een <script> tag kan je JavaScript direct in een HTML bestand ze
 
 Het isoleren van een programmeeromgeving wordt sandboxing genoemd, waarbij het idee is dat het programma onschadelijk in een sandbox speelt.
 
+eloquentjavascript.net. (z.d.-e). JavaScript and the Browser :: Eloquent JavaScript. Geraadpleegd op 25 februari 2021, van https://eloquentjavascript.net/13_browser.html
+
 # Bevindingen artikel 3
 
 De browser bouwt een model op van de structuur van het HTML document en gebruikt dit model om de pagina op het scherm te tekenen. Deze weergave wordt het Document Object Model of afgekort DOM genoemd. Dit word vaak vergeleken met een boom (syntaxtree). De DOM word ook wel de taal neutrale interface genoemd omdat het in meerdere talen de "standaard" is.
@@ -90,3 +94,5 @@ Er bestaan inline en blok elementen. Voorbeelden van inline elementen zijn bijvo
 Een style-attribuut kan één of meer declaraties bevatten, die een eigenschap (zoals color) zijn, gevolgd door een dubbele punt en een waarde (zoals groen). Als er meer dan één aangifte is, moeten ze worden gescheiden door puntkomma's, zoals in "color: red; border: none".
 
 Het stylingsysteem voor HTML wordt CSS genoemd, voor Cascading Style Sheets. Een stylesheet is een set regels voor het stylen van elementen in een document. Het kan in een <style> tag worden gegeven of in een extern bestand.
+
+eloquentjavascript.net. (z.d.-f). The Document Object Model :: Eloquent JavaScript. Geraadpleegd op 25 februari 2021, van https://eloquentjavascript.net/14_dom.html
