@@ -2,6 +2,8 @@
 
 In het kort: context verwijst naar het object waartoe een functie behoort.
 
+Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een functie behoort. Wanneer je het JavaScript keyword “this” gebruikt, verwijst het naar het object waartoe de functie behoort.
+
 `var a = {`<br>
 `name : 'a',`<br>
 `sayName : function() {`<br>
