@@ -30,6 +30,8 @@ Voor de meeste "event types" ontvangen handlers die op knooppunten met "children
 
 Voor de meeste soorten gebeurtenissen worden de JavaScript-gebeurtenis handlers aangeroepen voordat het standaardgedrag plaatsvindt. Als de handler niet wil dat dit normale gedrag zich voordoet, meestal omdat hij de gebeurtenis al heeft afgehandeld, kan hij de preventDefaultmethode voor het gebeurtenis object aanroepen.
 
+eloquentjavascript.net. (z.d.-a). Handling Events :: Eloquent JavaScript. Geraadpleegd op 25 februari 2021, van https://eloquentjavascript.net/15_event.html
+
 # Bevindingen artikel 2 (HTTP and Forms)
 
 Het Hypertext Transfer Protocol is het mechanisme waarmee gegevens worden opgevraagd en verstrekt op het World Wide Web.
@@ -75,3 +77,5 @@ Een formulier heeft meerdere tags tot zijn beschikking. Zoals:
 1. Inputs (text, password etc.)
 2. select
 3. textarea
+
+eloquentjavascript.net. (z.d.-c). HTTP and Forms :: Eloquent JavaScript. Geraadpleegd op 25 februari 2021, van https://eloquentjavascript.net/18_http.html
