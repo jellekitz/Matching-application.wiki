@@ -4,26 +4,19 @@ In het kort: context verwijst naar het object waartoe een functie behoort.
 
 Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een functie behoort. Wanneer je het JavaScript keyword “this” gebruikt, verwijst het naar het object waartoe de functie behoort.
 
-`var a = {`<br>
-`name : 'a',`<br>
-`sayName : function() {`<br>
-`alert(this.name);`<br>
-`}`<br>
-`}`
+```
+var a = {
+  name : 'a',
+  sayName : function() {
+    alert(this.name);
+  }
+}
 
-`a.sayName(); //a`
+a.sayName(); //a
+```
 
-`var b = {`<br>
-`name : 'b',`<br>
-`sayName : function() {`<br>
-`alert(this.name);`<br>
-`}`<br>
-`}`
-
-`b.sayName(); //b`
-
-Hierboven zie je twee voorbeelden. De eerste geeft een alert "a" en de tweede "b". 
-sayName runt in de context van variable a/b. this.name verwijst naar variable a -> name: a.
+Hierboven zie je een voorbeeld. Object a heeft een naam genaamd 'a'.
+sayName runt in de context van variable a. this.name verwijst naar variable a -> name: a.
 
 ## Bronnen
 
