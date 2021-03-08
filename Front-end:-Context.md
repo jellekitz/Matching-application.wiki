@@ -40,3 +40,5 @@ obj.foo() === obj; // true
 ## Bronnen
 
 What is the difference between scope and context in JavaScript. (2021, 10 februari). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+
+Morr, R. (2013, 16 augustus). Understanding Scope and Context in JavaScript | Ryan Morr. ryanmorr.com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/#:%7E:text=Fundamentally%2C%20scope%20is%20function%2Dbased,owns%E2%80%9D%20the%20currently%20executing%20code.
