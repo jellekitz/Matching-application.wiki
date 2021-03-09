@@ -18,22 +18,26 @@ Een gebied waar higher-order functions op hun best zijn is data processing. Om d
 
 Om de scripts in de dataset te vinden die nog in gebruik zijn, kan de volgende functie nuttig zijn. Het filtert de elementen in een array eruit die niet door een test slagen.
 
-`function filter(array, test) {`<br>
-  `let passed = [];`<br>
-  `for (let element of array) {`<br>
-    `if (test(element)) {`<br>
-      `passed.push(element);`<br>
-    `}`<br>
-  `}`<br>
-  `return passed;`<br>
-`}`
+```
+function filter(array, test) {
+  let passed = [];
+  for (let element of array) {
+    if (test(element)) {
+      passed.push(element);
+    }
+  }
+  return passed;
+}
 
-`console.log(filter(SCRIPTS, script => script.living));`
-`// → [{name: "Adlam", …}, …]`
+console.log(filter(SCRIPTS, script => script.living));`
+// → [{name: "Adlam", …}, …]
+```
 
 ### Uitkomst
 
-`[{name: "Adlam", …}, {name: "Arabic", …}, {…}, {…}, {…}, …]`
+```
+[{name: "Adlam", …}, {name: "Arabic", …}, {…}, {…}, {…}, …]
+```
 
 ## Transforming with map
 
