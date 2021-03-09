@@ -16,3 +16,11 @@ function init() {
 }
 init();
 ```
+
+## Bronnen
+
+Closures - JavaScript | MDN. (2021, 19 februari). developer.mozilla.org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+Han, B. (2020, 27 augustus). Understanding Closures in JavaScript - Frontend Weekly. Medium. https://medium.com/front-end-weekly/javascript-closures-54edf12606c4
+
+Contributor, T. (2011, 24 maart). lexical scoping (static scoping). WhatIs.com. https://whatis.techtarget.com/definition/lexical-scoping-static-scoping
