@@ -1,6 +1,6 @@
 # Front-end: Hoisting
 
-Hoisting is een JavaScript-mechanisme waarbij variabelen en functieverklaringen naar de top van hun bereik worden verplaatst voordat de code wordt uitgevoerd. Als we proberen een variabele te gebruiken voordat deze is gedeclareerd en geïnitialiseerd, dan zal deze als output undefined geven.
+Hoisting is een JavaScript-mechanisme waarbij variabelen en functieverklaringen naar de top van hun scope worden verplaatst voordat de code wordt uitgevoerd. Als we proberen een variabele te gebruiken voordat deze is gedeclareerd en geïnitialiseerd, dan zal deze als output undefined geven.
 
 ```
 // variabele voor dat het is gedeclareerd
