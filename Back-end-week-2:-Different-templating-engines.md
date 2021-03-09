@@ -16,22 +16,26 @@ PUG is daarentegen wel het zwaarst van de drie.
 
 EJS laat je eigenlijk gewoon JavaScript schrijven ipv een hele "nieuwe" taal te leren. Een voorbeeld wat ze laten zien ziet er zo uit:
 
-`<% if (user) { %>`<br>
-  `<h2><%= user.name %></h2>`<br>
-`<% } %>`
+```
+<% if (user) { %>
+  <h2><%= user.name %></h2>
+<% } %>
+```
 
 Zoals je hier boven al ziet zien de tags er als volgt uit `<% %>`.
 
 EJS maakt geen gebruik van het zogenoemde "block support" maar van layouts. Zo include je bijvoorbeeld een header en een footer.
 
-`<%- include('header'); -%>`<br>
-`<h1>`<br>
-  `Title`<br>
-`</h1>`<br>
-`<p>`<br>
-  `My page`<br>
-`</p>`<br>
-`<%- include('footer'); -%>`
+```
+<%- include('header'); -%>
+<h1>
+  Title
+</h1>
+<p>
+  My page
+</p>
+<%- include('footer'); -%>
+```
 
 EJS is het lichts van alle drie en vandaar dat deze ook zo snel blijkt te zijn.
 
@@ -41,36 +45,46 @@ Het gebruikt een template en een invoerobject om HTML of andere tekstformaten te
 
 Ipv dat je Handlebars installeert via de terminal doe je het deze keer door het in te laden.
 
-`<script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>`
-`<script>`
-  `// compile the template`
-  `var template = Handlebars.compile("Handlebars <b>{{doesWhat}}</b>");`
-  `// execute the compiled template and print the output to the console`
-  `console.log(template({ doesWhat: "rocks!" }));`
-`</script>`
+```
+<script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
+<script>
+  // compile the template
+  var template = Handlebars.compile("Handlebars <b>{{doesWhat}}</b>");
+  // execute the compiled template and print the output to the console
+  console.log(template({ doesWhat: "rocks!" }));
+</script>
+```
 
 ### Voorbeeld
 
 **Template**
 
-`<p>{{firstname}} {{lastname}}</p>`
+```
+<p>{{firstname}} {{lastname}}</p>
+```
 
 **Preparation-Script**
 
-`Handlebars.registerHelper('loud', function(string) {`<br>
-   `return string.toUpperCase()`<br>
-`});`
+```
+Handlebars.registerHelper('loud', function(string) {
+   return string.toUpperCase()
+});
+```
 
 **Input**
 
-`{`<br>
-  `firstname: "Yehuda",`<br>
-  `lastname: "Katz",`<br>
-`}`
+```
+{
+  firstname: "Yehuda",
+  lastname: "Katz",
+}
+```
 
 **Output**
 
-`<p>Yehuda Katz</p>`
+```
+<p>Yehuda Katz</p>
+```
 
 
 ## Conclusie
