@@ -8,19 +8,21 @@ Scope in JavaScript verwijst naar de huidige context van code, die de toegankeli
 
 **Voorbeeld:**
 
-`// Initialize a global variable`<br>
-`var species = "human";`
+```
+// Initialiseer een global variable
+var species = "human";
 
-`function transform() {`<br>
-  `// Initialize a local, function-scoped variable`<br>
-  `var species = "werewolf";`<br>
-  `console.log(species);`<br>
-`}`
+function transform() {
+  // Initialiseer een local, function-scoped variable
+  var species = "werewolf";
+  console.log(species);
+}
 
-`// Log the global and local variable`<br>
-`console.log(species);`<br>
-`transform();`<br>
-`console.log(species);`
+// Log de global en de local variable
+console.log(species);
+transform();
+console.log(species);
+```
 
 Wat hier opvalt in het voorbeeld is dat je **global variables** kunt loggen door `console.log(species);` & de functie te loggen `transform();`
 Maar je kan de local variable niet loggen dmv console.log, dit moet via de functie.
@@ -33,41 +35,47 @@ Om een goed overzicht te geven tussen function- and block-scoped variables zijn 
 
 ## if block using let
 
-`var fullMoon = true;`<br>
+```
+var fullMoon = true;
 
-`// Initialize a global variable`<br>
-`let species = "human";`
+// Initialiseer een global variable
+let species = "human";
 
-`if (fullMoon) {`<br>
-  `// Initialize a block-scoped variable`<br>
-  `let species = "werewolf";`<br>
-  `console.log(`It is a full moon. Lupin is currently a ${species}.`);`<br>
-`}`
+if (fullMoon) {
+  // Initialiseer een block-scoped variable
+  let species = "werewolf";
+  console.log(`It is a full moon. Lupin is currently a ${species}.`);
+}
 
-`console.log(`It is not a full moon. Lupin is currently a ${species}.`);`
+console.log(`It is not a full moon. Lupin is currently a ${species}.`);
+```
 
-### Output
-
-`It is a full moon. Lupin is currently a werewolf.`<br>
-`It is not a full moon. Lupin is currently a human.`
+```
+Output
+It is a full moon. Lupin is currently a werewolf.
+It is not a full moon. Lupin is currently a human.
+```
 
 ## Global & local var
 
-`// Use var to initialize a variable`<br>
-`var species = "human";`
+```
+// Gebruik maken van var om een ​​variabele te initialiseren
+var species = "human";
 
-`if (fullMoon) {`<br>
-  `// Attempt to create a new variable in a block`<br>
-  `var species = "werewolf";`<br>
-  `console.log(`It is a full moon. Lupin is currently a ${species}.`);`<br>
-`}`
+if (fullMoon) {`<br>
+  // Probeer een nieuwe variabele in een blok te maken
+  var species = "werewolf";
+  console.log(`It is a full moon. Lupin is currently a ${species}.`);
+}
 
-`console.log(`It is not a full moon. Lupin is currently a ${species}.`);`
+console.log(`It is not a full moon. Lupin is currently a ${species}.`);
+```
 
-### Output
-
-`It is a full moon. Lupin is currently a werewolf.`<br>
-`It is not a full moon. Lupin is currently a werewolf.`
+```
+Output
+It is a full moon. Lupin is currently a werewolf.
+It is not a full moon. Lupin is currently a werewolf.
+```
 
 Je ziet dat bij het tweede voorbeeld de output hetzelfde blijft wanneer het niet volle maan is. Dat komt omdat var if niet herkent als een deel van een andere, nieuwe scope.
 
