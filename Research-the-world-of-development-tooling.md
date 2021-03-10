@@ -33,3 +33,14 @@ Eigenlijk wilde ik tijdens deze opdracht niet aan me terminal zitten omdat ik va
 
 Ik heb spaceship-prompt geïnstalleerd en even door enkele bestanden heen ge-direct. Het is fancy, het viel me meteen op dat alles simpeler eruit ziet en dat je makkelijk ziet in welke folder je je bevind. Verdere functies moet ik later maar even goed uitpluizen.
 
+## Bronnen
+
+Microsoft. (2016b, april 14). Visual Studio Code Themes. https://code.visualstudio.com/docs/getstarted/themes
+
+Microsoft. (2016c, april 14). Visual Studio Code User and Workspace Settings. https://code.visualstudio.com/docs/getstarted/settings
+
+Getting Started with ESLint. (z.d.). ESLint - Pluggable JavaScript linter. Geraadpleegd op 10 maart 2021, van https://eslint.org/docs/user-guide/getting-started
+
+The Coding Train. (2018, 13 maart). Linting with ESLint. YouTube. https://www.youtube.com/watch?v=clzTwZgMlqE
+
+D. (z.d.-b). denysdovhan/spaceship-prompt. GitHub. Geraadpleegd op 10 maart 2021, van https://github.com/denysdovhan/spaceship-prompt
