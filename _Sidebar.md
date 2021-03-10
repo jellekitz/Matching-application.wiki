@@ -11,6 +11,7 @@
 - [Research the world of development tooling](https://github.com/jellekitz/Matching-application/wiki/Research-the-world-of-development-tooling)
 - [SASS, SCSS](https://github.com/jellekitz/Matching-application/wiki/SASS---SCSS)
 - [Express router](https://github.com/jellekitz/Matching-application/wiki/Express-Router)
+- [Overig](https://github.com/jellekitz/Matching-application/wiki/Overig)
 
 ## Front-end
 
