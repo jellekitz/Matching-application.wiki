@@ -25,3 +25,5 @@ Lexa stelt op hun startpagina een aantal vragen wat uiteindelijk leid tot het aa
 ![Optie 1](https://user-images.githubusercontent.com/15923433/110625409-ae5c4d80-819f-11eb-96b6-5b68b6662e4c.png)
 
 ![Optie 2](https://user-images.githubusercontent.com/15923433/110625422-b1573e00-819f-11eb-9f99-9b80e30db03e.png)
+
+Voor informatie over de job stories zie de pagina ["Jobstories"](https://github.com/jellekitz/Matching-application/wiki/Job-stories)
