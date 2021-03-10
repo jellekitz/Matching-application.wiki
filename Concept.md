@@ -2,6 +2,8 @@
 
 Ik ga een matching-applicatie maken voor wintersporters die graag samen met iemand de apreski in duiken. Hiervoor is het van belang dat mensen  een account kunnen aanmaken, deze kunnen veranderen en ook weer kunnen verwijderen.
 
+Ik heb voor dit concept gekozen omdat ik zelf dol ben op wintersport, maar natuurlijk helemaal waus ben van de apreski! Vaak ga ik samen met mijn familie om wintersport en die zien het niet meer zo zitten om na het skien nog even de kroeg in te duiken. Wat natuurlijk ontzettend balen is voor iemand zoals ik. Ik zal daarin niet de enige zijn en ik hoop zo dan met een mooi concept aan te komen voor mensen die in het zelfde schuitje zitten als ik, zodat niemand alleen de apreski in hoeft te duiken of zelfs het feestje zal missen.
+
 ## Onderzoek
 
 Hoe doen de concurrenten het?
