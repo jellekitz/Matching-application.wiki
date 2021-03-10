@@ -44,3 +44,7 @@ router.get('/', function (req, res) {
     })
 })
 ```
+
+## Bronnen
+
+expressjs. (z.d.). Express routing. expressjs.com. Geraadpleegd op 10 maart 2021, van https://expressjs.com/en/guide/routing.html
