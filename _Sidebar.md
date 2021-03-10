@@ -7,8 +7,8 @@
 - [Concept](https://github.com/jellekitz/Matching-application/wiki/Concept)
 - [Job stories](https://github.com/jellekitz/Matching-application/wiki/Job-stories)
 - [requirement list](https://github.com/jellekitz/Matching-application/wiki/requirement-list)
-- [Research the world of development tooling](https://github.com/jellekitz/Matching-application/wiki/Research-the-world-of-development-tooling)
 - [Wireframe](https://github.com/jellekitz/Matching-application/wiki/Wireframe)
+- [Research the world of development tooling](https://github.com/jellekitz/Matching-application/wiki/Research-the-world-of-development-tooling)
 
 ## Front-end
 
