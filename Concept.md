@@ -26,4 +26,10 @@ Lexa stelt op hun startpagina een aantal vragen wat uiteindelijk leid tot het aa
 
 ![Optie 2](https://user-images.githubusercontent.com/15923433/110625422-b1573e00-819f-11eb-9f99-9b80e30db03e.png)
 
+## Bronnen
+
+relatieplanet. (z.d.). Relatieplanet | De beste datingsite. relatieplanet.nl. Geraadpleegd op 10 maart 2021, van https://www.relatieplanet.nl/
+
+LEXA. (z.d.). Datingsite | Schrijf je gratis in en bekijk profielen van singles op Lexa. Dating met Lexa. Geraadpleegd op 10 maart 2021, van https://www.lexa.nl/unlogged/landing/?mtcmk=910786&klid=9903&ktid=0&tckka=210310132737526200&tckvs=210310132737522841&gclid=Cj0KCQiA-aGCBhCwARIsAHDl5x9bNiYlyUzCcLsYEldEBRU6-kdVuPJZcfhRzTAFrH-LA_giBKD6r0caAuyXEALw_wcB
+
 Voor informatie over de job stories zie de pagina ["Jobstories"](https://github.com/jellekitz/Matching-application/wiki/Job-stories)
